@@ -1,9 +1,3 @@
-# Original frontend demo README
-
-This is archived project documentation. For current run and test instructions, use the [repository README](https://github.com/cindytrang/pipeline#readme). Paths and environment details below reflect the earlier version.
-
----
-
 # Chat Visualizer
 
 This is a simple program that hosts a website on your computer to visualize given chat logs. It shows chat messages as a heatmap, for example to visualize the predictions of a machine learning model.

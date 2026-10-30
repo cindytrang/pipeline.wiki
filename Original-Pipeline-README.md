@@ -1,9 +1,3 @@
-# Original NLP pipeline README
-
-This is archived project documentation. For current run and test instructions, use the [repository README](https://github.com/cindytrang/pipeline#readme). Paths and environment details below reflect the earlier version.
-
----
-
 ## Project Overview ##
 **Title:** Child Abuse Behavior Detection on Smartphones  
 

@@ -1,11 +1,7 @@
 ## Project documentation
 
-- [Home](Home)
-- [Current README](https://github.com/cindytrang/pipeline#readme)
+- [NLP pipeline and frontend demo](Home)
+- [NLP pipeline](Original-Pipeline-README)
+- [Chat visualiser](Original-Frontend-README)
+- [Run and test the project](https://github.com/cindytrang/pipeline#readme)
 - [Improvement tickets](https://github.com/cindytrang/pipeline/issues)
-
-## Archived READMEs
-
-- [Previous combined project](Previous-Project-README)
-- [Original NLP pipeline](Original-Pipeline-README)
-- [Original frontend demo](Original-Frontend-README)
